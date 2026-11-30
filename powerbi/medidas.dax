@@ -1,0 +1,9 @@
+// Renomeie a tabela importada para Postos. Crie as medidas separadamente.
+
+Total de Postos = SUM('Postos'[Quantidade])
+
+Total de Municípios = DISTINCTCOUNT('Postos'[Município])
+
+Total de Bandeiras = DISTINCTCOUNT('Postos'[Bandeira])
+
+Participação da Bandeira (%) = DIVIDE([Total de Postos], CALCULATE([Total de Postos], REMOVEFILTERS('Postos'[Bandeira])))

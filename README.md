@@ -8,6 +8,16 @@ Resolvi transformar essa experiência em um pequeno projeto de análise de dados
 
 A proposta é mostrar como uma base organizada pode ajudar a enxergar padrões e apoiar análises comerciais e operacionais.
 
+
+
+## Prévia visual do painel
+
+A imagem abaixo resume os principais números da base e a comparação entre cidades e bandeiras.
+
+![Painel visual — postos de combustível no Paraná](imagens/dashboard-postos-parana.svg)
+
+A prévia foi gerada a partir dos CSVs agregados do projeto. **Não é uma captura do Power BI.** Para criar um dashboard interativo no Power BI Desktop, disponibilizei um [passo a passo com Power Query e medidas DAX](powerbi/README.md).
+
 ## O que encontrei
 
 Na exportação utilizada, identifiquei **2.892 instalações únicas em 397 municípios do Paraná**.

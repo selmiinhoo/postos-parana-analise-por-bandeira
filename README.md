@@ -1,24 +1,60 @@
-# Postos de combustível no Paraná
+# Análise de postos de combustível no Paraná 📊
 
-Como os postos se distribuem por município e bandeira? Este projeto de portfólio foi inspirado na segmentação que eu fazia na OMEGA para organizar uma carteira de postos por cidade e bandeira.
+## Por que escolhi esse tema?
 
-## Resultados
+Durante minha experiência na **Omega**, trabalhei com uma carteira de postos de combustível. Uma parte importante da rotina era entender onde os clientes estavam, como os postos se distribuíam entre as cidades e quais bandeiras tinham maior presença em cada região.
 
-A exportação analisada contém **2.892 instalações únicas em 397 municípios**. Curitiba tem 350 postos na base, com liderança da Vibra (102). Em Londrina, a Bandeira Branca soma 51 dos 105 postos.
+Resolvi transformar essa experiência em um pequeno projeto de análise de dados. A pergunta que guiou o trabalho foi simples: **como os postos de combustível se distribuem pelo Paraná, considerando município e bandeira?**
+
+A proposta é mostrar como uma base organizada pode ajudar a enxergar padrões e apoiar análises comerciais e operacionais.
+
+## O que encontrei
+
+Na exportação utilizada, identifiquei **2.892 instalações únicas em 397 municípios do Paraná**.
+
+Alguns exemplos que chamaram minha atenção:
+
+- **Curitiba:** 350 postos na base; a Vibra aparece com 102.
+- **Londrina:** 105 postos, dos quais 51 são classificados como Bandeira Branca.
 
 | Município | Bandeira Branca | Ipiranga | Raízen | Vibra | Outras | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | Curitiba | 82 | 64 | 64 | 102 | 38 | 350 |
 | Londrina | 51 | 17 | 9 | 22 | 6 | 105 |
 
-## Dados e método
+Esses números representam **a exportação analisada**, não necessariamente a situação atual de todos os postos do estado.
 
-Filtrei a exportação original por UF = PR e conferi a unicidade pelo código de instalação i-Simp. A bandeira corresponde ao campo Vinculação a Distribuidor. As contagens refletem a exportação usada no projeto. Os arquivos publicados neste pacote contêm somente totais agregados por município e bandeira.
+## Como organizei os dados
 
-- [Matriz por município](dados/matriz_por_cidade.csv)
-- [Totais estaduais por bandeira](dados/resumo_por_bandeira.csv)
-- [Dados para Power BI](dados/postos_por_cidade_e_bandeira.csv)
+Comecei filtrando os registros do **Paraná (UF = PR)** e conferindo as instalações únicas pelo código **i-Simp**. Para a comparação entre bandeiras, utilizei o campo **Vinculação a Distribuidor**.
 
-## Como explorar no Power BI
+Depois, reuni as quantidades por município e bandeira, criando arquivos mais simples para consultar e comparar.
 
-Importe o CSV de dados para Power BI como UTF-8, com separador ponto e vírgula. Em uma matriz, coloque Município nas linhas, Bandeira nas colunas e a soma de Quantidade nos valores. Adicione filtros de Município e Bandeira para comparar os recortes.
+O repositório traz os resultados agregados, sem publicar a base completa de instalações.
+
+## Onde entram Power BI e Power Query?
+
+Tenho estudado **Power BI, Power Query e Python** para ampliar minhas habilidades em dados. Este projeto é um exemplo de análise que pode ser levada ao Power BI para facilitar a exploração dos resultados.
+
+Os CSVs disponíveis aqui já permitem montar um relatório com:
+
+- **Power Query:** importar os arquivos, conferir tipos de dados, ajustar nomes das colunas e preparar a tabela.
+- **Power BI:** criar indicadores, gráficos de barras, uma matriz por município e bandeira e filtros para explorar cada região.
+
+**Importante:** neste repositório publiquei os arquivos CSV e a análise descritiva. Não há arquivo `.pbix`, código Python ou transformação do Power Query salvos aqui; as etapas acima são sugestões para evoluir a visualização.
+
+## Arquivos do projeto
+
+- [Matriz de postos por município](dados/matriz_por_cidade.csv)
+- [Resumo estadual por bandeira](dados/resumo_por_bandeira.csv)
+- [Tabela pronta para importar no Power BI](dados/postos_por_cidade_e_bandeira.csv)
+
+Para explorar os dados no Power BI, importe o último CSV usando **UTF-8** e separador **ponto e vírgula**. Uma boa primeira visualização é uma matriz com **Município** nas linhas, **Bandeira** nas colunas e a **soma de Quantidade** nos valores.
+
+## O que esse projeto representa para mim
+
+Minha experiência profissional começou em funções comerciais e de relacionamento B2B, mas sempre tive interesse em entender o que os números mostram sobre uma operação.
+
+Esse projeto conecta um setor que conheço na prática ao que venho aprendendo em análise de dados. É um trabalho simples, mas mostra como gosto de organizar informações, fazer comparações e tirar conclusões úteis.
+
+*Projeto de portfólio, com resultados referentes à base utilizada.*
